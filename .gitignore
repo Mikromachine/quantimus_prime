@@ -1,0 +1,4 @@
+.env
+__pycache__/
+*.pyc
+quantimus_prime.zip
